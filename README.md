@@ -179,3 +179,8 @@ source code.
 ## License
 
 [MIT](LICENSE)
+
+## Citation
+
+Hyunwook Shin. ShapeVote.
+https://doi.org/10.5281/zenodo.25776712
