@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"votename/vote"
+	"shapevote/vote"
 )
 
 const tricky = `//go:build !never

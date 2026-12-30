@@ -1,4 +1,4 @@
-module votename
+module shapevote
 
 go 1.25
 

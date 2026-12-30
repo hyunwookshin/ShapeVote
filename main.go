@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 
-// Command votename minifies a Go package and chooses variable names by voting
+// Command shapevote minifies a Go package and chooses variable names by voting
 // to make the source compress more effectively.
 package main
 
@@ -16,8 +16,8 @@ import (
 
 	"github.com/andybalholm/brotli"
 
-	"votename/gosrc"
-	"votename/vote"
+	"shapevote/gosrc"
+	"shapevote/vote"
 )
 
 func main() {
@@ -25,7 +25,7 @@ func main() {
 	private := flag.Bool("private", false, "also shorten unexported names (can break code that looks them up at run time)")
 	out := flag.String("o", "", "write a copy of the package directory, with the new names, to this new directory")
 	flag.Usage = func() {
-		fmt.Fprintf(flag.CommandLine.Output(), "usage: votename [flags] package-directory\n")
+		fmt.Fprintf(flag.CommandLine.Output(), "usage: shapevote [flags] package-directory\n")
 		flag.PrintDefaults()
 	}
 	flag.Parse()
@@ -34,7 +34,7 @@ func main() {
 		os.Exit(2)
 	}
 	if err := run(flag.Arg(0), *target, *out, *private); err != nil {
-		fmt.Fprintln(os.Stderr, "votename:", err)
+		fmt.Fprintln(os.Stderr, "shapevote:", err)
 		os.Exit(1)
 	}
 }

@@ -6,6 +6,6 @@ authors:
   - family-names: Shin
     given-names: Hyunwook
 license: MIT
-version: "0.1.0"
+version: "0.1.1"
 date-released: 2026-12-29
 repository-code: "https://github.com/hyunwookshin/shapevote"

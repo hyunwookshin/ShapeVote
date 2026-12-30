@@ -18,7 +18,7 @@ import (
 	"slices"
 	"strings"
 
-	"votename/vote"
+	"shapevote/vote"
 )
 
 // File represents a minified source file.
@@ -211,7 +211,7 @@ func (p *Package) Check(names []string) error {
 func (p *Package) unique() []string {
 	out := make([]string, len(p.Func))
 	for v := range out {
-		out[v] = fmt.Sprintf("votename_%d_", v)
+		out[v] = fmt.Sprintf("shapevote_%d_", v)
 	}
 	return out
 }

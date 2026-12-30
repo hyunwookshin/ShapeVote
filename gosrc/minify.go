@@ -12,7 +12,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"votename/vote"
+	"shapevote/vote"
 )
 
 // lexeme represents a Go token or a //go: comment.
